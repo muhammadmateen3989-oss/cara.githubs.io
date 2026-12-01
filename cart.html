@@ -1,0 +1,322 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara</title>
+    <link rel="style icon" type="icon" href="img/top.png">
+    <link rel='stylesheet' href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a  href="index.html">Home</a></li>
+                <li><a  href="shop.html">Shop</a></li>
+                <li><a  href="blog.html">Blog</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a  href="contact.html">Contact</a></li>
+                <li id="lg-bage"><a class="active" href="cart.html"><i class="far fa-shopping-bag"></i></li>
+                <a href="#" id="close"><i class="far fa-times"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a class="active" href="cart.html"><i class="far fa-shopping-bag"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="page-header" class="about-header">
+        <h2>#at-to-cart</h2>
+        <p>Add you coupan code & SAVE upto 70%!</p>
+    </section>
+
+    <section id="cart" class="section-p1">
+        
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>Remove</td>
+                    <td>Image</td>
+                    <td>Product Name</td>
+                    <td>Price</td>
+                    <td>Quantity</td>
+                    <td>Sudtotal</td>
+                </tr>
+            </thead>
+            <tbody id="ali" class="cart-whole">
+                                               
+            </tbody>
+        </table>  
+        
+    </section>
+
+    <section id="cart-add" class="section-p1">
+        <div id="coupon">
+            <h3>Apply Coupon</h3>
+            <div>
+                <input type="text" placeholder="Enter Your Coupon" name="" id="">
+                <button class="normal">Apply</button>
+            </div>
+        </div>
+
+        <div id="subtotal">
+            <h3>Cart Total</h3>
+            <table id="ali2">               
+            </table>
+            <button class="normal">Procceed to checkout</button>
+        </div>
+    </section>
+    
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletter</h4>
+            <p>Get E-mail update about our latest shop and <span>special offer's.</span></p>
+        </div>
+        <div class="form">
+            <input type="email" placeholder="Your email address">
+            <button type="submit" class="normal">Sign Up</button>
+        </div>
+    </section>
+
+    <footer id="" class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>  562 Wellington Road, Street 32 ,San Francisco</p>
+            <p><strong>Phone:</strong>  +92-300-0000000 / +92-300-0000000</p>
+            <p><strong>Hours:</strong>  10:00 - 18:00, Mon - Sun </p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Iformation</a>
+            <a href="#">Privacy policy</a>
+            <a href="#">Teams & Conditions</a>
+            <a href="#">Contact us</a>            
+        </div>
+
+        
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">track My Order</a>
+            <a href="#">Hlep</a>            
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Paymeat Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>@ 2021, UnKnow etc - HTML CSS Ecommerce website.</p>
+        </div>
+    </footer>
+
+    <script>
+    </script>
+
+    <script src="java.js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara | Shopping Cart</title>
+
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt="Cara"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a class="active cart-link" href="cart.html">
+                        <i class="far fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+                <li><a href="#" id="close"><i class="far fa-times"></i></a></li>
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <a href="cart.html">
+                <i class="far fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section id="page-header" class="about-header">
+        <h2>#Shopping Cart</h2>
+        <p>Enjoy your shopping experience with Cara!</p>
+    </section>
+
+    <!-- Cart -->
+    <section id="cart" class="section-p1">
+
+        <div class="cart-heading">
+            <div>
+                <h2>Your Shopping Cart</h2>
+                <p>Review your selected products</p>
+            </div>
+            <a href="shop.html" class="continue-shopping">
+                <i class="far fa-arrow-left"></i> Continue Shopping
+            </a>
+        </div>
+
+        <div class="cart-table">
+            <table width="100%">
+                <thead>
+                    <tr>
+                        <td>Remove</td>
+                        <td>Image</td>
+                        <td>Product</td>
+                        <td>Price</td>
+                        <td>Quantity</td>
+                        <td>Subtotal</td>
+                    </tr>
+                </thead>
+
+                <tbody id="ali"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- Cart Bottom -->
+    <section id="cart-add" class="section-p1">
+
+        <div id="coupon">
+            <h3>Have A Coupon?</h3>
+            <p>Enter your coupon code here.</p>
+
+            <div class="coupon-box">
+                <input type="text" placeholder="Enter Your Coupon">
+                <button class="normal">Apply Coupon</button>
+            </div>
+        </div>
+
+        <div id="subtotal">
+            <h3>Cart Summary</h3>
+
+            <table id="ali2"></table>
+
+            <button class="normal checkout-btn">
+                Proceed To Checkout
+                <i class="far fa-arrow-right"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletter</h4>
+            <p>Get E-mail updates about our latest shop and
+                <span>special offers.</span>
+            </p>
+        </div>
+
+        <div class="form">
+            <input type="email" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, Street 32</p>
+            <p><strong>Phone:</strong> +92-300-0000000</p>
+            <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sun</p>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="cart.html">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Cara - HTML CSS Ecommerce Website</p>
+        </div>
+    </footer>
+
+    <script src="java.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
